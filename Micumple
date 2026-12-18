@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Cumpleaños de Víctor · 22.12.2026</title>
+<meta name="claude:search" content="Sitio web interactivo de un cumpleaños privado en Lima el 22 de diciembre de 2026. Muestra cuenta regresiva, línea de tiempo del día, tarjetas de actividades con enlaces a Google Maps, mapa esquemático, checklist y presupuesto editable. Estética de evento VIP, nightlife y festival en negro y neón violeta.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<style>
+:root{--bg:#07070b;--g:#15151d;--g2:#22222e;--w:#f4f4f8;--m:#9a9aae;--v:#8b5cff;--b:#27d3ff;--s:#c9ccd6;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px;background:var(--bg)}
+body{background:var(--bg);color:var(--w);font-family:'Helvetica Neue',Arial,sans-serif;overflow-x:hidden;line-height:1.5}
+h1,h2,h3,.big{font-family:Impact,'Arial Narrow Bold','Helvetica Neue',sans-serif;text-transform:uppercase;letter-spacing:.02em;font-weight:400}
+nav{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;z-index:20;display:flex;gap:4px;overflow-x:auto;padding:10px 12px;background:rgba(7,7,11,.8);backdrop-filter:blur(10px);border-bottom:1px solid var(--g2)}
+nav a{color:var(--s);text-decoration:none;font-size:12px;letter-spacing:.12em;text-transform:uppercase;padding:6px 12px;border-radius:99px;white-space:nowrap}
+nav a:hover{background:var(--g2)}
+section{padding:80px 20px;max-width:980px;margin:auto}
+.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;position:relative;overflow:hidden;max-width:none;padding-top:90px}
+#fx{position:absolute;inset:0;width:100%;height:100%}
+.beam{position:absolute;top:-20%;width:40vw;height:140%;filter:blur(40px);opacity:.35;transform-origin:top;animation:sweep 7s ease-in-out infinite alternate}
+.b1{left:5%;background:linear-gradient(var(--v),transparent 70%)}
+.b2{right:5%;background:linear-gradient(var(--b),transparent 70%);animation-delay:-3s}
+@keyframes sweep{from{transform:rotate(-14deg)}to{transform:rotate(14deg)}}
+.hero>*:not(canvas):not(.beam){position:relative;z-index:2}
+.tag{letter-spacing:.4em;font-size:12px;color:var(--b);text-transform:uppercase}
+.big{font-size:clamp(54px,17vw,190px);line-height:.88;margin:14px 0;background:linear-gradient(180deg,#fff 30%,var(--s) 60%,#5b5b70);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:0 0 0 transparent}
+.big span{display:block;-webkit-text-stroke:0;background:linear-gradient(90deg,var(--v),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent}
+.date{font-size:clamp(16px,4vw,26px);letter-spacing:.35em}
+.quote{color:var(--s);margin:18px 0 26px;font-style:italic}
+.cd{display:flex;gap:10px;margin-bottom:30px}
+.cd div{background:rgba(21,21,29,.8);border:1px solid var(--g2);border-radius:12px;padding:12px 8px;min-width:64px}
+.cd b{display:block;font:400 clamp(28px,8vw,44px) Impact,sans-serif;color:var(--w)}
+.cd small{font-size:10px;letter-spacing:.2em;color:var(--m);text-transform:uppercase}
+.btn{display:inline-block;border:0;cursor:pointer;color:#fff;text-decoration:none;font-weight:700;letter-spacing:.18em;text-transform:uppercase;font-size:13px;padding:16px 30px;border-radius:99px;background:linear-gradient(90deg,var(--v),var(--b));box-shadow:0 0 30px rgba(139,92,255,.55);transition:.25s}
+.btn:hover{transform:translateY(-2px) scale(1.03);box-shadow:0 0 50px rgba(39,211,255,.6)}
+.btn.s{padding:10px 18px;font-size:11px;background:transparent;border:1px solid var(--s);box-shadow:none}
+.btn.s:hover{border-color:var(--b);color:var(--b)}
+h2{font-size:clamp(36px,9vw,72px);line-height:1}
+h2+p{color:var(--m);margin:8px 0 36px}
+.line{position:relative;padding-left:26px}
+.line:before{content:"";position:absolute;left:5px;top:0;bottom:0;width:2px;background:linear-gradient(var(--v),var(--b),var(--v));box-shadow:0 0 12px var(--v)}
+.card{position:relative;margin-bottom:26px;border-radius:18px;overflow:hidden;background:var(--g);border:1px solid var(--g2);opacity:0;transform:translateY(30px);transition:opacity .7s,transform .7s}
+.card.in{opacity:1;transform:none}
+.card:before{content:"";position:absolute;left:-26px;top:34px;width:12px;height:12px;border-radius:50%;background:var(--b);box-shadow:0 0 14px var(--b)}
+.art{height:150px;display:flex;align-items:flex-end;justify-content:space-between;padding:14px 18px;position:relative;overflow:hidden}
+.art i{font-style:normal;font-size:64px;filter:drop-shadow(0 0 18px rgba(255,255,255,.35))}
+.art em{font:400 46px Impact,sans-serif;font-style:normal;color:rgba(255,255,255,.92)}
+.body{padding:18px}
+.body h3{font-size:30px;margin-bottom:2px}
+.loc{color:var(--b);font-size:13px;letter-spacing:.06em;margin-bottom:8px}
+.body p{color:var(--s);font-size:15px;margin-bottom:14px}
+.note{font-size:12px;color:var(--m);margin:-6px 0 14px}
+.a1{background:linear-gradient(135deg,#2b1b6b,#07070b 80%)}
+.a2{background:radial-gradient(circle at 80% 20%,#8b5cff,transparent 50%),linear-gradient(#1a1a24,#0b0b10)}
+.a3{background:linear-gradient(160deg,#0a3c52,#27d3ff 130%)}
+.cine{background:#000;border-color:#555;box-shadow:0 0 40px rgba(201,204,214,.15)}
+.cine .art{background:repeating-linear-gradient(90deg,#111 0 14px,#0a0a0a 14px 28px),#000;background-blend-mode:normal;box-shadow:inset 0 -40px 60px #000}
+.cine .art:after{content:"ENTRADA GENERAL · INFINITY VISION";position:absolute;top:14px;right:-34px;transform:rotate(18deg);font-size:10px;letter-spacing:.2em;border:1px solid var(--s);padding:3px 30px;color:var(--s)}
+.cine .body h3{letter-spacing:.12em;color:var(--s)}
+.club{border-color:var(--v);background:#0b0618;box-shadow:0 0 40px rgba(139,92,255,.35),inset 0 0 60px rgba(39,211,255,.08);animation:pulse 2.4s infinite alternate}
+@keyframes pulse{to{box-shadow:0 0 70px rgba(39,211,255,.5),inset 0 0 80px rgba(139,92,255,.2)}}
+.club .art{background:conic-gradient(from 90deg at 50% 120%,var(--v),var(--b),#ff2bd6,var(--v));}
+.club .body h3{color:var(--b);text-shadow:0 0 16px var(--b)}
+.alt{display:grid;gap:12px;margin-top:6px}
+.alt div{border:1px dashed var(--v);border-radius:12px;padding:14px}
+.alt b{color:var(--b)}
+.alt .btn{margin-top:8px}
+#map{width:100%;border-radius:18px;background:#0d0d14;border:1px solid var(--g2)}
+.legend{display:grid;gap:8px;margin-top:16px}
+.legend a{display:flex;gap:10px;align-items:center;color:var(--s);text-decoration:none;padding:10px 14px;background:var(--g);border-radius:10px;font-size:14px}
+.legend span{width:24px;height:24px;border-radius:50%;background:var(--v);display:grid;place-items:center;font-size:12px;font-weight:700;flex:none}
+.legend a:hover{outline:1px solid var(--b)}
+.chk{display:flex;align-items:center;gap:14px;padding:16px;margin-bottom:8px;background:var(--g);border:1px solid var(--g2);border-radius:12px;cursor:pointer;user-select:none}
+.chk input{appearance:none;width:24px;height:24px;border:2px solid var(--m);border-radius:7px;flex:none;display:grid;place-items:center;cursor:pointer}
+.chk input:checked{background:linear-gradient(135deg,var(--v),var(--b));border-color:transparent}
+.chk input:checked:after{content:"✓";font-weight:700}
+.chk input:checked+span{text-decoration:line-through;color:var(--m)}
+.bar{height:8px;background:var(--g2);border-radius:9px;margin:14px 0 22px;overflow:hidden}
+.bar div{height:100%;width:0;background:linear-gradient(90deg,var(--v),var(--b));transition:.4s}
+.row{display:grid;grid-template-columns:1fr 110px;gap:8px;margin-bottom:8px;align-items:center}
+.row label{color:var(--s)}
+input[type=number]{width:100%;background:var(--g);border:1px solid var(--g2);color:var(--w);padding:12px;border-radius:10px;font-size:16px}
+input[type=number]:focus{outline:1px solid var(--b)}
+.tot{display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid var(--s);margin-top:14px;padding-top:14px}
+.tot b{font:400 40px Impact,sans-serif;color:var(--b)}
+footer{text-align:center;padding:60px 20px 80px;color:var(--m);font-size:12px;letter-spacing:.3em;text-transform:uppercase}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<nav><a href="#top">Inicio</a><a href="#timeline">Timeline</a><a href="#mapa">Mapa</a><a href="#plan">Checklist</a><a href="#budget">Presupuesto</a></nav>
+
+<section class="hero" id="top">
+<div class="beam b1"></div><div class="beam b2"></div><canvas id="fx"></canvas>
+<div class="tag">Evento privado · Lima · Perú</div>
+<h1 class="big">CUMPLEAÑOS<span>DE VÍCTOR</span></h1>
+<div class="date">22 DICIEMBRE 2026</div>
+<p class="quote">“Un día. Una celebración. Recuerdos ilimitados.”</p>
+<div class="cd" id="cd"><div><b>--</b><small>Días</small></div><div><b>--</b><small>Hrs</small></div><div><b>--</b><small>Min</small></div><div><b>--</b><small>Seg</small></div></div>
+<a class="btn" href="#timeline">Comenzar la experiencia</a>
+</section>
+
+<section id="timeline">
+<h2>El Recorrido</h2><p>Del encuentro a la madrugada. Seis actos, un solo día.</p>
+<div class="line" id="tl"></div>
+</section>
+
+<section id="mapa">
+<h2>La Ruta</h2><p>Mapa esquemático de Lima con todos los puntos. Toca un punto o la lista para abrirlo en Google Maps.</p>
+<svg id="map" viewBox="0 0 360 480"></svg>
+<div class="legend" id="legend"></div>
+</section>
+
+<section id="plan">
+<h2>Detrás de Escena</h2><p>Lo que falta dejar listo antes del 22.</p>
+<div class="bar"><div id="pb"></div></div>
+<div id="cl"></div>
+</section>
+
+<section id="budget">
+<h2>El Presupuesto</h2><p>Monto estimado por actividad, en soles (S/). Se guarda en este dispositivo.</p>
+<div id="bd"></div>
+<div class="tot"><span>TOTAL ESTIMADO</span><b id="tt">S/ 0</b></div>
+</section>
+<footer>Cumpleaños de Víctor · 22.12.2026</footer>
+
+<script>
+var ACTS=[
+{t:"11:00 AM",n:"Encuentro",l:"Estación Cabitos",q:"Estación Cabitos Lima",d:"Punto de partida. Encuentro con Ross y arranca el día.",i:"📍",c:"a1",lat:-12.1075,lng:-77.0295,tag:"Cabitos"},
+{t:"12:45 PM",n:"Hora del Almuerzo",l:"Anima e Cuore",q:"Anima e Cuore Lima",d:"Almuerzo reservado. Mesa, buena comida y brindis de apertura.",i:"🍝",c:"a2",lat:-12.1195,lng:-77.0340,tag:"Anima e Cuore"},
+{t:"2:30 PM",n:"Helado y Playa",l:"Freddo / Larcomar",q:"Freddo Larcomar Lima",d:"Helado, paseo y vista al mar desde el malecón.",i:"🍦",c:"a3",lat:-12.1318,lng:-77.0300,tag:"Larcomar"},
+{t:"5:40 PM",n:"Hora de Cine",l:"Cineplanet Primavera",q:"Cineplanet Primavera Lima",d:"Avengers: Doomsday en Infinity Vision, con combo de canchita.",i:"🎬",c:"cine",lat:-12.1103,lng:-76.9919,tag:"Cineplanet Primavera",note:"Horario provisional sujeto a cartelera. Alternativa: Jockey Plaza / Cinemark."},
+{t:"8:30–9:30 PM",n:"Después de la Película",l:"Por definir",q:"restaurantes cerca de Cineplanet Primavera Lima",d:"Cena ligera opcional. Evaluar si todavía queda espacio después de la canchita.",i:"🍔",c:"a2",lat:null,tag:null},
+{t:"10:30 PM",n:"Vida Nocturna",l:"Dos alternativas, elección pendiente",q:"La Casona de Camaná Lima",d:"La parte más intensa del día. Se decide según disponibilidad y ambiente.",i:"🪩",c:"club",alt:[
+{k:"A",n:"La Casona de Camaná",w:"Centro de Lima",q:"La Casona de Camaná Lima"},
+{k:"B",n:"Calle de las Pizzas",w:"Miraflores",q:"Calle de las Pizzas Miraflores Lima"}]}
+];
+var PTS=[
+{n:"Estación Cabitos",q:"Estación Cabitos Lima",lat:-12.1075,lng:-77.0295},
+{n:"Anima e Cuore",q:"Anima e Cuore Lima",lat:-12.1195,lng:-77.0340},
+{n:"Freddo / Larcomar",q:"Freddo Larcomar Lima",lat:-12.1318,lng:-77.0300},
+{n:"Cineplanet Primavera",q:"Cineplanet Primavera Lima",lat:-12.1103,lng:-76.9919},
+{n:"Cineplanet Jockey Plaza (alternativa)",q:"Cineplanet Jockey Plaza Lima",lat:-12.0851,lng:-76.9755},
+{n:"La Casona de Camaná",q:"La Casona de Camaná Lima",lat:-12.0475,lng:-77.0335},
+{n:"Calle de las Pizzas",q:"Calle de las Pizzas Miraflores Lima",lat:-12.1215,lng:-77.0300}];
+var TASKS=["Reserva del restaurante","Confirmación del helado","Entradas de cine","Horario de película","Disponibilidad de discotecas","Transporte","Regreso seguro"];
+var COSTS=["Almuerzo","Helado","Entradas de cine","Canchita y bebidas","Cena ligera","Nightlife","Transporte"];
+var $=function(i){return document.getElementById(i)};
+function gm(q){return"https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(q)}
+function store(k,v){try{if(v===undefined){var r=localStorage.getItem(k);return r?JSON.parse(r):null}localStorage.setItem(k,JSON.stringify(v))}catch(e){return null}}
+
+/* timeline */
+var h="";
+ACTS.forEach(function(a,x){
+h+='<article class="card '+(a.c==="cine"?"cine ":a.c==="club"?"club ":"")+'"><div class="art '+a.c+'"><i>'+a.i+'</i><em>'+a.t+'</em></div><div class="body"><h3>'+a.n+'</h3><div class="loc">📍 '+a.l+'</div><p>'+a.d+'</p>'+(a.note?'<div class="note">'+a.note+'</div>':'');
+if(a.alt){h+='<div class="alt">';a.alt.forEach(function(o){h+='<div><b>Opción '+o.k+'</b> · '+o.n+'<br><small style="color:var(--m)">'+o.w+'</small><br><a class="btn s" target="_blank" rel="noopener" href="'+gm(o.q)+'">Abrir en Maps</a></div>'});h+='</div>'}
+else h+='<a class="btn s" target="_blank" rel="noopener" href="'+gm(a.q)+'">Abrir en Google Maps</a>';
+h+='</div></article>'});
+$("tl").innerHTML=h;
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)e.target.classList.add("in")})},{threshold:.15});
+document.querySelectorAll(".card").forEach(function(c){io.observe(c)});
+
+/* map */
+(function(){
+var W=360,H=480,la0=-12.03,la1=-12.145,lo0=-77.06,lo1=-76.95,s="";
+function X(l){return(l-lo0)/(lo1-lo0)*W}function Y(l){return(l-la0)/(la1-la0)*H}
+s+='<defs><pattern id="gr" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#1c1c28" stroke-width="1"/></pattern></defs><rect width="360" height="480" fill="url(#gr)"/>';
+s+='<path d="M0 0H52C70 90 40 180 62 260S95 400 120 480H0Z" fill="#0b2b3a" opacity=".7"/><path d="M52 0C70 90 40 180 62 260S95 400 120 480" fill="none" stroke="#27d3ff" stroke-width="2" opacity=".6"/><text x="12" y="250" fill="#27d3ff" font-size="11" letter-spacing="3" transform="rotate(-90 12 250)" opacity=".7">OCÉANO PACÍFICO</text>';
+var p=PTS.map(function(q){return[X(q.lng),Y(q.lat)]});
+s+='<polyline points="'+[0,1,2,3,5].map(function(i){return p[i].join(",")}).join(" ")+'" fill="none" stroke="#8b5cff" stroke-width="2" stroke-dasharray="5 5" opacity=".8"/>';
+PTS.forEach(function(q,i){
+var x=p[i][0],y=p[i][1],right=x<250;
+s+='<a href="'+gm(q.q)+'" target="_blank"><circle cx="'+x+'" cy="'+y+'" r="16" fill="#8b5cff" opacity=".25"/><circle cx="'+x+'" cy="'+y+'" r="9" fill="'+(i===4?"#c9ccd6":"#8b5cff")+'" stroke="#fff" stroke-width="1.5"/><text x="'+x+'" y="'+(y+4)+'" fill="#fff" font-size="10" font-weight="700" text-anchor="middle">'+(i+1)+'</text><text x="'+(right?x+16:x-16)+'" y="'+(y+4)+'" fill="#f4f4f8" font-size="10" text-anchor="'+(right?"start":"end")+'">'+q.n.split(" (")[0]+'</text></a>'});
+$("map").innerHTML=s;
+var l="";PTS.forEach(function(q,i){l+='<a target="_blank" rel="noopener" href="'+gm(q.q)+'"><span>'+(i+1)+'</span>'+q.n+'</a>'});
+$("legend").innerHTML=l+'<p style="color:var(--m);font-size:12px">Las posiciones son aproximadas y el mapa es esquemático. Para la ruta exacta usa los botones de Google Maps.</p>'})();
+
+/* checklist */
+var cs=store("vb_cl")||{};
+function renderCl(){var h="",n=0;TASKS.forEach(function(t,i){var c=!!cs[i];if(c)n++;h+='<label class="chk"><input type="checkbox" data-i="'+i+'"'+(c?" checked":"")+'><span>'+t+'</span></label>'});
+$("cl").innerHTML=h;$("pb").style.width=(n/TASKS.length*100)+"%"}
+$("cl").addEventListener("change",function(e){cs[e.target.dataset.i]=e.target.checked;store("vb_cl",cs);renderCl()});
+renderCl();
+
+/* budget */
+var bv=store("vb_bd")||{};
+(function(){var h="";COSTS.forEach(function(c,i){h+='<div class="row"><label for="b'+i+'">'+c+'</label><input type="number" inputmode="decimal" min="0" id="b'+i+'" data-i="'+i+'" placeholder="0" value="'+(bv[i]||"")+'"></div>'});
+$("bd").innerHTML=h;calc()})();
+function calc(){var t=0;for(var k in bv)t+=parseFloat(bv[k])||0;$("tt").textContent="S/ "+t.toLocaleString("es-PE",{maximumFractionDigits:2})}
+$("bd").addEventListener("input",function(e){bv[e.target.dataset.i]=e.target.value;store("vb_bd",bv);calc()});
+
+/* countdown (22 Dec 2026, 00:00 Lima) */
+var T=new Date("2026-12-22T00:00:00-05:00").getTime();
+function tick(){var d=T-Date.now(),b=document.querySelectorAll("#cd b");
+if(d<=0){$("cd").innerHTML='<div style="padding:14px 26px"><b style="font-size:30px">ES HOY</b></div>';return}
+var v=[Math.floor(d/864e5),Math.floor(d/36e5)%24,Math.floor(d/6e4)%60,Math.floor(d/1e3)%60];
+v.forEach(function(x,i){b[i].textContent=String(x).padStart(2,"0")})}
+tick();setInterval(tick,1000);
+
+/* particles */
+(function(){var c=$("fx"),x=c.getContext("2d"),P=[],w,h;
+function rs(){w=c.width=c.offsetWidth;h=c.height=c.offsetHeight}rs();window.addEventListener("resize",rs);
+for(var i=0;i<60;i++)P.push({x:Math.random(),y:Math.random(),r:Math.random()*1.8+.4,s:Math.random()*.0004+.0001,c:Math.random()>.5?"139,92,255":"39,211,255",a:Math.random()});
+(function f(){x.clearRect(0,0,w,h);P.forEach(function(p){p.y-=p.s;p.a+=.01;if(p.y<0)p.y=1;x.fillStyle="rgba("+p.c+","+(.3+.4*Math.abs(Math.sin(p.a)))+")";x.beginPath();x.arc(p.x*w,p.y*h,p.r,0,7);x.fill()});requestAnimationFrame(f)})()})();
+</script>
+</body>
+</html>
